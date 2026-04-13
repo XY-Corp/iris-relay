@@ -41,7 +41,7 @@ setuptools.setup(
         'simplejson==3.20.1',
         'slackclient==0.16',
         'twilio==6.44.1',
-        'urllib3==1.26.13',
+        'urllib3==2.6.3',
         'falcon==3.1.1',
         'ujson==5.5.0',
         'irisclient==1.3.0',
