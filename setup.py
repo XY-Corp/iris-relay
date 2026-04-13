@@ -32,7 +32,7 @@ setuptools.setup(
         'pysaml2==7.4.2',
         'PyYAML==6.0.1',
         'gevent==23.9.1',
-        'requests==2.32.3',
+        'requests==2.33.0',
         'requests-futures==1.0.0',
         'google-api-python-client==2.150.0',
         'SQLAlchemy==1.4.36',
