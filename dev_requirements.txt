@@ -1,6 +1,6 @@
 gunicorn
 pytest
-requests==2.32.3
+requests==2.33.0
 flake8
 Sphinx
 sphinxcontrib-httpdomain
