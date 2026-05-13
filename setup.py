@@ -43,7 +43,7 @@ setuptools.setup(
         'twilio==6.44.1',
         'urllib3==1.26.13',
         'falcon==3.1.1',
-        'ujson==5.5.0',
+        'ujson==5.12.1',
         'irisclient==1.3.0',
         'oncallclient==1.1.0',
         'cryptography>=41.0.5,<45'
